@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Source Serif 4", "Palatino Linotype", Palatino, serif;
+  --font-body: "Source Serif 4", "Palatino Linotype", Palatino, serif;
+
+  --color-bg: #f3efe6;
+  --color-surface: #ebe4d6;
+  --color-paper: #fbf7f0;
+  --color-text: #1c1f1e;
+  --color-accent: #2a5560;
+  --color-accent-2: #9a5638;
+
+  --color-neutral-100: #f8f4ec;
+  --color-neutral-200: #ece6da;
+  --color-neutral-300: #d8d0c4;
+  --color-neutral-400: #b8b0a4;
+  --color-neutral-500: #968e84;
+  --color-neutral-600: #746c64;
+  --color-neutral-700: #564f48;
+  --color-neutral-800: #3a352f;
+  --color-neutral-900: #241f1b;
+
+  --color-accent-100: #e8f2f3;
+  --color-accent-200: #cfe3e6;
+  --color-accent-300: #a8ccd2;
+  --color-accent-400: #6ea3ad;
+  --color-accent-500: #447987;
+  --color-accent-600: #2f6270;
+  --color-accent-700: #234e5a;
+  --color-accent-800: #1a3c46;
+  --color-accent-900: #122830;
+
+  --color-accent-2-100: #f8eee8;
+  --color-accent-2-200: #efd8cc;
+  --color-accent-2-300: #e0b49c;
+  --color-accent-2-400: #c88764;
+  --color-accent-2-500: #b06a46;
+  --color-accent-2-600: #9a5638;
+  --color-accent-2-700: #7c422b;
+  --color-accent-2-800: #5c3121;
+  --color-accent-2-900: #3d2116;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+  }
+}
+
+@media print {
+  @page {
+    size: A3 landscape;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .sheet-stage {
+    transform: none !important;
+    width: 420mm !important;
+    height: 297mm !important;
+  }
+
+  .sheet-page {
+    break-after: page;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+}
