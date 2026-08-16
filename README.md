@@ -32,6 +32,17 @@ npm test           # includes Excel format checks
 3. Save as `.xlsx` and upload it on the profile.
 4. Blank cells keep the published figure. Invalid numbers are skipped, not written as zero.
 
+## Share as a single file
+
+A self-contained snapshot lives at:
+
+- [`docs/index.html`](docs/index.html) — open in any browser, no install
+- [`public/tamaki-regional-profile-2026.html`](public/tamaki-regional-profile-2026.html) — same file, downloadable from the app
+
+Send that one HTML file by email or chat. Recipients double-click it. Print uses A3 landscape.
+
+GitHub Pages (once enabled): https://samselwyn85.github.io/tamaki-regional-profile-2026/
+
 ## Geography
 
 TPK Tāmaki Makaurau — South Kaipara to the southern Manukau. Statistical geography is the Auckland region (Waitematā + Auckland + Counties Manukau Health NZ districts).

@@ -153,6 +153,13 @@ export function Viewer() {
                 <RotateCcw size={14} /> Reset
               </button>
             ) : null}
+            <a
+              href="/tamaki-regional-profile-2026.html"
+              download="Tamaki-Regional-Profile-2026.html"
+              className="inline-flex items-center gap-1.5 rounded-md border border-neutral-300 bg-paper px-2.5 py-1.5 text-[12.5px] font-medium text-neutral-800 hover:bg-neutral-100"
+            >
+              <FileText size={14} /> Single HTML
+            </a>
             <button
               type="button"
               onClick={() => window.print()}
